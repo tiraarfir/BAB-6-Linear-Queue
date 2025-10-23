@@ -1,0 +1,7 @@
+a. Kosong: Front = -1 dan Rear = -1.
+b. Penuh: Rear = MAX - 1.
+c. Bisa diisi: Rear < MAX - 1.
+d. Ada isinya: Front ≠ -1 dan Front ≤ Rear.
+e. Tak bisa diisi tapi belum ada yang keluar: terjadi jika Rear = MAX - 1 namun Front > 0.
+f. Perlu di-reset: ketika Rear = MAX - 1 dan Front > 0, supaya ruang kosong bisa digunakan lagi.
+

@@ -1,0 +1,4 @@
+a. Jika F = 15, R = 37, maka
+Jumlah pengantri yang belum dilayani = R - F + 1 = 37 - 15 + 1 = 23 orang.
+b. Jika n = 100, R = 37, maka
+Jumlah kolom yang masih bisa diisi = n - R - 1 = 100 - 37 - 1 = 62 kolom.

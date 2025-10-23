@@ -1,0 +1,15 @@
+Algoritma:
+1.Selama jumlah delete < 10 dan antrian belum kosong, lakukan:
+
+Jika Front == -1, tampilkan "Antrian kosong", berhenti.
+
+Ambil data Queue[Front].
+
+Tampilkan data yang dihapus.
+
+Tambah Front = Front + 1.
+
+Jika Front > Rear, set Front = Rear = -1.
+
+2.Ulangi sampai antrian kosong atau delete 10 kali.
+

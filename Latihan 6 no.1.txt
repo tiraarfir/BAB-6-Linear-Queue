@@ -1,0 +1,16 @@
+Algoritma:
+1.Inisialisasi Front = -1, Rear = -1.
+
+2.Selama jumlah data < 10 dan antrian belum penuh, lakukan:
+Input data (record).
+
+Jika Rear == MAX-1, tampilkan "Antrian penuh", berhenti.
+
+Jika Front == -1, set Front = 0.
+
+Tambah Rear = Rear + 1.
+
+Simpan data ke Queue[Rear].
+
+3.Ulangi sampai penuh atau input selesai.
+

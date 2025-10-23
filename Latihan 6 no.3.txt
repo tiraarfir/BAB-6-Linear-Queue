@@ -1,0 +1,14 @@
+a. Inisialisasi:
+•	Front = -1, Rear = -1.
+b. Insert (Enqueue):
+•	Jika Rear == MAX-1, tampilkan "Antrian penuh".
+•	Jika Front == -1, set Front = 0.
+•	Tambah Rear = Rear + 1.
+•	Masukkan data ke Queue[Rear].
+c. Delete (Dequeue):
+•	Jika Front == -1, tampilkan "Antrian kosong".
+•	Ambil data dari Queue[Front].
+•	Tambah Front = Front + 1.
+•	Jika Front > Rear, set Front = Rear = -1.
+d. Reset:
+•	Set Front = Rear = -1.
